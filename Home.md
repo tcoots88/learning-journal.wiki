@@ -21,9 +21,9 @@ Cheat Sheet
 
 - **absolute** - Absolute paths specify a location (file or directory) in relation to the root directory. You can identify them easily as they always begin with a forward slash ( / )
 - **relative** - Relative paths specify a location (file or directory) in relation to where we currently are in the system. They will not begin with a slash.
-- **~** **Tilde** - This is a shortcut for your home directory. 
-- **.** **Dot** - This is a reference to your current directory.
-- **..** **DotDot** - This is a reference to the parent directory. You can use this several times in a path to keep going up the hierarchy. 
+- **~**  - **Tilde** - This is a shortcut for your home directory. 
+- **.**  - **Dot** - This is a reference to your current directory.
+- **..**  - **DotDot** - This is a reference to the parent directory. You can use this several times in a path to keep going up the hierarchy. 
 - **pwd** - **Print Working Directory** -  It tells you what your current or present working directory is.
 - **ls** - **list** - List the contents of a directory.
 - **cd** - **Change Directory** - move to another directory.
